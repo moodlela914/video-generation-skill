@@ -1,0 +1,15 @@
+[Script Info]
+Title: KTV Subtitles - Muse Example Segment 1
+ScriptType: v4.00+
+PlayResX: 1280
+PlayResY: 720
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Noto Sans CJK TC,28,&H00FFFF,&HFFFFFF,&H80000000,&H80000000,0,0,0,0,100,100,0,0,1,2,0,2,10,10,36,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:05.84,Default,,0,0,0,,{\k24}大{\k8}家{\k40}好，{\k12}我{\k12}是{\k68}Muse，{\k12}你{\k12}的{\k16}個{\k16}人{\k32}AI{\k12}助{\k12}理，{\k60}隨{\k16}時{\k12}陪{\k12}你{\k28}工{\k36}作，{\k16}也{\k16}陪{\k16}你{\k20}教{\k60}學。
